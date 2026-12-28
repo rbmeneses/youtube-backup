@@ -101,8 +101,8 @@ O `yt-dlp` pode exigir um runtime JavaScript para solucionar os desafios de assi
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/seu-usuario/youtube-hub-downloader-pro.git
-   cd youtube-hub-downloader-pro
+   git clone https://github.com/rbmeneses/youtube-backup.git
+   cd youtube-backup
    ```
 
 2. **Crie e ative um ambiente virtual:**
@@ -129,7 +129,7 @@ O `yt-dlp` pode exigir um runtime JavaScript para solucionar os desafios de assi
 Execute o comando do Streamlit na raiz do projeto:
 
 ```bash
-streamlit run app.py
+streamlit run Youtube-backup.py
 ```
 
 A aplicação estará acessível no navegador através do endereço: `http://localhost:8501`

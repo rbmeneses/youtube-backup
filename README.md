@@ -10,6 +10,10 @@ Uma aplicação Web de alta performance desenvolvida em **Streamlit** e **yt-dlp
 O sistema conta com um **Mecanismo Resiliente de Fallback em Cascata**, contornando bloqueios de bot, restrições de player client e erros de indisponibilidade de formato (como restrições a *storyboards*).
 
 
+## Aviso de uso
+
+Esta ferramenta destina-se ao backup do seu próprio conteúdo e de conteúdo com licença livre ou com autorização do titular dos direitos. Respeite os Termos de Serviço do YouTube e os direitos autorais aplicáveis. Não utilize esta ferramenta para baixar ou distribuir obras de terceiros sem autorização. O autor não se responsabiliza pelo uso indevido desta ferramenta.
+
 ## Capturas de tela
 
 ![Busca](print-busca.png)
